@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Luis A. Mata G. - Full Stack Developer | Ingeniero de Sistemas con 15 años de experiencia en desarrollo empresarial escalable">
-    <meta name="keywords" content="Full Stack Developer, PHP, Laravel, Java, Spring Boot, React, Vue, WordPress Developer, Caracas Venezuela">
+    <meta name="description" content="Luis A. Mata G. — Full Stack Developer e Ingeniero de Sistemas con 15 años de experiencia en arquitectura, e-commerce, APIs, ERP e integraciones de pago.">
+    <meta name="keywords" content="Full Stack Developer, PHP, Laravel, Java, Spring Boot, React, Vue, APIs REST, e-commerce, Caracas Venezuela">
     <meta name="author" content="Luis A. Mata G.">
     
     <!-- Open Graph / Social Media -->
     <meta property="og:type" content="profile">
     <meta property="og:title" content="Luis A. Mata G. - Full Stack Developer">
-    <meta property="og:description" content="Ingeniero de Sistemas con 15 años de experiencia en soluciones empresariales escalables">
+    <meta property="og:description" content="Ingeniero de Sistemas con 15 años de experiencia en arquitectura, e-commerce, APIs REST, ERP y pagos digitales">
     <meta property="og:url" content="https://lalan21j.github.io">
     
     <title>Luis A. Mata G. | Full Stack Developer</title>
@@ -28,9 +28,9 @@
            VARIABLES & RESET
            ========================================= */
         :root {
-            --primary-color: #6d4aff;
-            --primary-dark: #5a3fd4;
-            --secondary-color: #00d4ff;
+            --primary-color: #2563eb;
+            --primary-dark: #0f172a;
+            --secondary-color: #22d3ee;
             --bg-light: #ffffff;
             --bg-dark: #0a0a0a;
             --bg-gray: #f8f9fa;
@@ -138,7 +138,7 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 16px 20px;
+            padding: 8px 20px;
             max-width: 1200px;
             margin: 0 auto;
         }
@@ -147,6 +147,14 @@
             font-size: 1.5rem;
             font-weight: 700;
             color: var(--primary-color);
+        }
+
+        .logo img {
+            display: block;
+            width: 52px;
+            height: 52px;
+            object-fit: cover;
+            border-radius: 50%;
         }
 
         .nav-links {
@@ -193,8 +201,7 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+            background: linear-gradient(135deg, #0f172a 0%, #172554 58%, #1d4ed8 100%);
             color: white;
             position: relative;
             overflow: hidden;
@@ -259,6 +266,48 @@
             font-weight: 400;
             opacity: 0.9;
             margin-bottom: 24px;
+        }
+
+        .hero-kicker {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 18px;
+            padding: 7px 14px;
+            border: 1px solid rgba(34, 211, 238, 0.45);
+            border-radius: 999px;
+            color: #a5f3fc;
+            background: rgba(15, 23, 42, 0.35);
+            font-size: 0.85rem;
+            letter-spacing: 0.04em;
+        }
+
+        .hero-kicker i {
+            color: var(--secondary-color);
+        }
+
+        .hero-intro {
+            max-width: 720px;
+            margin: -12px auto 24px;
+            color: rgba(255, 255, 255, 0.82);
+            font-size: 1.05rem;
+        }
+
+        .hero-stack {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin: 0 auto 30px;
+        }
+
+        .hero-stack span {
+            padding: 6px 12px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.08);
+            color: white;
+            font-size: 0.85rem;
         }
 
         .hero-location {
@@ -837,7 +886,9 @@
     <!-- Navigation -->
     <nav class="navbar" id="navbar">
         <div class="nav-container">
-            <div class="logo">LM</div>
+            <div class="logo">
+                <img src="https://avatars.githubusercontent.com/u/14109534?v=4" alt="avatar" />
+            </div>
             <ul class="nav-links">
                 <li><a href="#inicio" class="nav-link">Inicio</a></li>
                 <li><a href="#sobre-mi" class="nav-link">Sobre Mí</a></li>
@@ -859,16 +910,28 @@
                 <i class="fas fa-code"></i>
             </div>
             <h1 class="hero-name">Luis A. Mata G.</h1>
+            <p class="hero-kicker"><i class="fas fa-terminal"></i> DESARROLLO FULL STACK · ARQUITECTURA · INTEGRACIONES</p>
             <p class="hero-role">Full Stack Developer | Ingeniero de Sistemas</p>
+            <p class="hero-intro">15 años creando soluciones digitales escalables: desde plataformas web y e-commerce hasta APIs, sistemas empresariales y pagos digitales.</p>
             <p class="hero-location">
                 <i class="fas fa-map-marker-alt"></i> Caracas, Venezuela
             </p>
+            <div class="hero-stack" aria-label="Tecnologías principales">
+                <span>PHP · Laravel</span>
+                <span>Java · Spring Boot</span>
+                <span>React · Vue</span>
+                <span>REST APIs</span>
+                <span>MySQL · PostgreSQL</span>
+            </div>
             <div class="cta-buttons">
                 <a href="#contacto" class="btn btn-primary">
                     <i class="fas fa-envelope"></i> Contactar
                 </a>
                 <a href="#experiencia" class="btn btn-secondary">
                     <i class="fas fa-briefcase"></i> Ver Experiencia
+                </a>
+                <a href="Luis_Mata_FullStackDeveloper_CV.pdf" class="btn btn-secondary" download>
+                    <i class="fas fa-file-arrow-down"></i> Descargar CV
                 </a>
             </div>
         </div>
@@ -878,7 +941,7 @@
     <section class="about" id="sobre-mi">
         <div class="container">
             <h2 class="section-title">Sobre Mí</h2>
-            <p class="section-subtitle">Ingeniero de Sistemas con trayectoria comprobada</p>
+            <p class="section-subtitle">Ingeniero de Sistemas enfocado en producto, escalabilidad y calidad de software</p>
             
             <div class="about-grid">
                 <div class="about-card fade-in">
@@ -886,8 +949,9 @@
                         <p>
                             Soy un <strong>Ingeniero de Sistemas y Full Stack Developer con 15 años de experiencia</strong> 
                             diseñando, desarrollando y manteniendo soluciones empresariales escalables. 
-                            Especializado en arquitectura de software, e-commerce, integración de APIs REST, 
-                            sistemas ERP y plataformas de pagos digitales.
+                            Especializado en arquitectura de software, e-commerce, integración de APIs REST,
+                            sistemas ERP y plataformas de pagos digitales. He participado en la entrega de
+                            <strong>más de 20 proyectos</strong> desde su desarrollo hasta producción.
                         </p>
                         <p>
                             Tengo un historial comprobado trabajando remotamente para clientes en 
@@ -904,7 +968,7 @@
                     </div>
                     <div class="achievement-item">
                         <div class="achievement-number">4</div>
-                        <div class="achievement-label">Equipos Liderados</div>
+                        <div class="achievement-label">Contratos con liderazgo de equipos</div>
                     </div>
                     <div class="achievement-item">
                         <div class="achievement-number">5+</div>
@@ -939,11 +1003,15 @@
                         <span class="skill-tag">JavaScript ES6+</span>
                         <span class="skill-tag">TypeScript</span>
                         <span class="skill-tag">Laravel 5-12</span>
+                        <span class="skill-tag">CodeIgniter</span>
                         <span class="skill-tag">Spring Boot</span>
+                        <span class="skill-tag">Spring MVC</span>
                         <span class="skill-tag">NestJS</span>
-                        <span class="skill-tag">REST API</span>
+                        <span class="skill-tag">Express.js</span>
+                        <span class="skill-tag">REST APIs</span>
                         <span class="skill-tag">Microservicios</span>
-                        <span class="skill-tag">OAuth2/JWT</span>
+                        <span class="skill-tag">OAuth2 · JWT</span>
+                        <span class="skill-tag">Spring Security</span>
                     </div>
                 </div>
 
@@ -958,9 +1026,13 @@
                         <span class="skill-tag">Vue 2/3</span>
                         <span class="skill-tag">Angular 14+</span>
                         <span class="skill-tag">Nuxt 2/3</span>
-                        <span class="skill-tag">TailwindCSS</span>
-                        <span class="skill-tag">Bootstrap</span>
+                        <span class="skill-tag">TailwindCSS 2/3</span>
+                        <span class="skill-tag">Vuetify</span>
+                        <span class="skill-tag">PrimeVue</span>
+                        <span class="skill-tag">Nuxt UI</span>
+                        <span class="skill-tag">Bootstrap 3-5</span>
                         <span class="skill-tag">HTML5/CSS3</span>
+                        <span class="skill-tag">Sass · jQuery</span>
                         <span class="skill-tag">Vuex/Pinia</span>
                         <span class="skill-tag">Redux</span>
                     </div>
@@ -973,7 +1045,7 @@
                     </div>
                     <h3 class="skill-title">Bases de Datos</h3>
                     <div class="skill-list">
-                        <span class="skill-tag">MySQL 5-9</span>
+                        <span class="skill-tag">MySQL 5.x · 8.x · 9.x</span>
                         <span class="skill-tag">PostgreSQL 11-18</span>
                         <span class="skill-tag">MongoDB 6-8</span>
                         <span class="skill-tag">Redis 6-8</span>
@@ -981,7 +1053,11 @@
                         <span class="skill-tag">MariaDB</span>
                         <span class="skill-tag">Prisma</span>
                         <span class="skill-tag">Sequelize</span>
+                        <span class="skill-tag">TypeORM</span>
+                        <span class="skill-tag">Mongoose</span>
                         <span class="skill-tag">Hibernate</span>
+                        <span class="skill-tag">Spring Data JPA</span>
+                        <span class="skill-tag">Eloquent</span>
                     </div>
                 </div>
 
@@ -993,14 +1069,12 @@
                     <h3 class="skill-title">DevOps & Cloud</h3>
                     <div class="skill-list">
                         <span class="skill-tag">Docker 20+</span>
-                        <span class="skill-tag">AWS</span>
+                        <span class="skill-tag">AWS · EC2 · S3 · RDS</span>
                         <span class="skill-tag">CI/CD</span>
-                        <span class="skill-tag">Git Flow</span>
+                        <span class="skill-tag">Git · GitHub · GitLab</span>
+                        <span class="skill-tag">Bitbucket · Git Flow</span>
                         <span class="skill-tag">Grafana</span>
-                        <span class="skill-tag">EC2/S3/RDS</span>
-                        <span class="skill-tag">Postman</span>
-                        <span class="skill-tag">Jest</span>
-                        <span class="skill-tag">SonarQube</span>
+                        <span class="skill-tag">Logging · monitoreo</span>
                     </div>
                 </div>
 
@@ -1014,10 +1088,11 @@
                         <span class="skill-tag">PayPal</span>
                         <span class="skill-tag">Stripe</span>
                         <span class="skill-tag">MercadoPago</span>
-                        <span class="skill-tag">Bet360</span>
+                        <span class="skill-tag">Pay4Fun · TotalPago</span>
+                        <span class="skill-tag">Integraciones de gaming</span>
                         <span class="skill-tag">Webhooks</span>
-                        <span class="skill-tag">PCI-DSS</span>
-                        <span class="skill-tag">Rate Limiting</span>
+                        <span class="skill-tag">OAuth · rate limiting</span>
+                        <span class="skill-tag">Procesamiento asíncrono</span>
                     </div>
                 </div>
 
@@ -1031,10 +1106,29 @@
                         <span class="skill-tag">Clean Code</span>
                         <span class="skill-tag">SOLID</span>
                         <span class="skill-tag">OWASP Top 10</span>
+                        <span class="skill-tag">Clean Architecture</span>
+                        <span class="skill-tag">MVC · Hexagonal</span>
                         <span class="skill-tag">Agile/Scrum</span>
                         <span class="skill-tag">TDD</span>
                         <span class="skill-tag">Code Review</span>
-                        <span class="skill-tag">Hexagonal Arch</span>
+                        <span class="skill-tag">PHPUnit · Jest</span>
+                        <span class="skill-tag">Postman · Playwright</span>
+                        <span class="skill-tag">SonarQube</span>
+                    </div>
+                </div>
+
+                <!-- Mobile & Languages -->
+                <div class="skill-category fade-in">
+                    <div class="skill-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="skill-title">Complementarias</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">Flutter</span>
+                        <span class="skill-tag">Español nativo</span>
+                        <span class="skill-tag">Inglés B1</span>
+                        <span class="skill-tag">Portugués intermedio</span>
+                        <span class="skill-tag">Colaboración remota</span>
                     </div>
                 </div>
             </div>
@@ -1057,20 +1151,23 @@
                                 <h3 class="timeline-title">Full Stack Developer</h3>
                                 <p class="timeline-company">Don Gestión — Remoto (Argentina)</p>
                             </div>
-                            <span class="timeline-period">Feb 2022 - Mar 2026</span>
+                            <span class="timeline-period">Feb 2022 – May 2026</span>
                         </div>
                         <ul class="timeline-description">
-                            <li>Desarrollo de plataforma e-commerce desde cero (catálogo, carrito, checkout con múltiples métodos de pago)</li>
-                            <li>Mantenimiento evolutivo del sistema ERP/gestión empresarial donGestión</li>
-                            <li>Mejora del módulo de caja rápida (POS) con soporte técnico continuo</li>
-                            <li>Refactorización de módulo legacy reduciendo deuda técnica en 40%</li>
+                            <li>Desarrollé desde cero una plataforma e-commerce con catálogo, carrito y checkout para múltiples métodos de pago.</li>
+                            <li>Mantuve y evolucioné el ERP donGestión, creando módulos y mejorando la estabilidad del sistema.</li>
+                            <li>Mejoré el módulo de caja rápida (POS) y brindé soporte continuo a operaciones en producción.</li>
+                            <li>Colaboré en proyectos internos y en la refactorización de un módulo legacy, reduciendo su deuda técnica en 40%.</li>
+                            <li>Trabajé con stakeholders para convertir necesidades de negocio en especificaciones técnicas.</li>
                         </ul>
                         <div class="timeline-stack">
                             <span class="skill-tag">PHP 7/8</span>
-                            <span class="skill-tag">Laravel 12</span>
+                            <span class="skill-tag">Laravel 5/7/12</span>
                             <span class="skill-tag">MySQL 8</span>
+                            <span class="skill-tag">JavaScript · TypeScript</span>
                             <span class="skill-tag">Vue 3</span>
-                            <span class="skill-tag">REST API</span>
+                            <span class="skill-tag">NestJS · Prisma</span>
+                            <span class="skill-tag">REST APIs</span>
                         </div>
                     </div>
                 </div>
@@ -1084,13 +1181,13 @@
                                 <h3 class="timeline-title">Full Stack Developer</h3>
                                 <p class="timeline-company">Bet Connections — Remoto (Paraguay)</p>
                             </div>
-                            <span class="timeline-period">Ene 2020 - Feb 2022</span>
+                            <span class="timeline-period">Apr 2020 – Feb 2022</span>
                         </div>
                         <ul class="timeline-description">
-                            <li>Integración de 15+ APIs de proveedores de juegos de casino</li>
-                            <li>Implementación de pasarelas de pago (PayPal, Stripe, Pay4Fun) siguiendo PCI-DSS</li>
-                            <li>Mantenimiento de sistemas de apuestas con alta disponibilidad</li>
-                            <li>Diseño y desarrollo de APIs REST para integraciones con terceros</li>
+                            <li>Integré más de 15 APIs de proveedores de juegos, cuidando su compatibilidad, estabilidad y sincronización en tiempo real.</li>
+                            <li>Implementé PayPal, Stripe, Pay4Fun y proveedores locales como Mercantil y TotalPago, con foco en seguridad y prevención de fraude.</li>
+                            <li>Mantuve sistemas de apuestas de carreras de caballos y galgos para operaciones de alta disponibilidad.</li>
+                            <li>Diseñé APIs REST para intercambiar datos con sistemas de terceros.</li>
                         </ul>
                         <div class="timeline-stack">
                             <span class="skill-tag">PHP 7</span>
@@ -1098,6 +1195,7 @@
                             <span class="skill-tag">MySQL 8</span>
                             <span class="skill-tag">Vue 2</span>
                             <span class="skill-tag">React</span>
+                            <span class="skill-tag">TypeScript · Spring Boot</span>
                         </div>
                     </div>
                 </div>
@@ -1111,19 +1209,20 @@
                                 <h3 class="timeline-title">Full Stack Developer</h3>
                                 <p class="timeline-company">KS2 — Híbrido (Venezuela)</p>
                             </div>
-                            <span class="timeline-period">Feb 2017 - Feb 2020</span>
+                            <span class="timeline-period">Sep 2017 – Feb 2020</span>
                         </div>
                         <ul class="timeline-description">
-                            <li>Desarrollo de sistemas empresariales institucionales (SGAP, SIBIPOL, SIGECO, VISIPOL)</li>
-                            <li>Soluciones para BANDES y CORPOELEC con enfoque en seguridad y escalabilidad</li>
-                            <li>Liderazgo de equipos de 3-7 desarrolladores (sprints, daily standups, code reviews)</li>
+                            <li>Desarrollé sistemas institucionales como SGAP, SIBIPOL, SIGECO, VISIPOL y MINPPAL.</li>
+                            <li>Entregué soluciones para BANDES y CORPOELEC con control de acceso por roles y trazabilidad de auditoría.</li>
+                            <li>Lideré equipos de 3 a 7 desarrolladores, coordinando sprints, reuniones diarias, revisiones de código y entregas.</li>
                         </ul>
                         <div class="timeline-stack">
                             <span class="skill-tag">PHP 7</span>
-                            <span class="skill-tag">Laravel 6</span>
-                            <span class="skill-tag">PostgreSQL 9.6</span>
+                            <span class="skill-tag">Laravel 5/6</span>
+                            <span class="skill-tag">MySQL · PostgreSQL</span>
                             <span class="skill-tag">React</span>
                             <span class="skill-tag">Vue 2</span>
+                            <span class="skill-tag">Express.js · REST APIs</span>
                         </div>
                     </div>
                 </div>
@@ -1135,20 +1234,19 @@
                         <div class="timeline-header">
                             <div>
                                 <h3 class="timeline-title">Full Stack Developer</h3>
-                                <p class="timeline-company">CENCOEX — Caracas, Venezuela</p>
+                                <p class="timeline-company">CENCOEX — Centro Nacional de Comercio Exterior</p>
                             </div>
-                            <span class="timeline-period">Ene 2016 - Feb 2017</span>
+                            <span class="timeline-period">Sep 2016 – Aug 2017</span>
                         </div>
                         <ul class="timeline-description">
-                            <li>Mantenimiento del portal web de importación y procesamiento de divisas</li>
-                            <li>Evolución de sistemas RUSAD, SICAD y Sistema de Exportación</li>
-                            <li>Desarrollo de aplicaciones web full-stack con autenticación segura</li>
+                            <li>Mantuve el portal de solicitudes de importación y procesamiento de divisas para personas y empresas.</li>
+                            <li>Evolucioné los sistemas RUSAD, SICAD y de Exportación, cuidando disponibilidad y datos financieros sensibles.</li>
+                            <li>Desarrollé aplicaciones web full stack con mecanismos seguros de autenticación y autorización.</li>
                         </ul>
                         <div class="timeline-stack">
-                            <span class="skill-tag">Java 8</span>
-                            <span class="skill-tag">Spring Boot</span>
-                            <span class="skill-tag">Oracle 12c</span>
-                            <span class="skill-tag">REST API</span>
+                            <span class="skill-tag">Java · Spring Boot · Spring MVC</span>
+                            <span class="skill-tag">Spring Security · JPA</span>
+                            <span class="skill-tag">Oracle 12c · REST APIs</span>
                         </div>
                     </div>
                 </div>
@@ -1160,14 +1258,14 @@
                         <div class="timeline-header">
                             <div>
                                 <h3 class="timeline-title">Full Stack Developer</h3>
-                                <p class="timeline-company">CPNB — Caracas, Venezuela</p>
+                                <p class="timeline-company">CPNB — Cuerpo de Policía Nacional Bolivariana</p>
                             </div>
-                            <span class="timeline-period">Ene 2013 - Dic 2015</span>
+                            <span class="timeline-period">Feb 2013 – Sep 2015</span>
                         </div>
                         <ul class="timeline-description">
-                            <li>Actualización de sistema de registro de detenidos e implementación de SIGEFIRRHH</li>
-                            <li>Sistemas administrativos internos con dashboards de análisis</li>
-                            <li>Aplicaciones web internas optimizadas para rendimiento concurrente</li>
+                            <li>Actualicé el sistema de registro de detenidos e implementé SIGEFIRRHH para la gestión de recursos humanos.</li>
+                            <li>Creé sistemas administrativos con carga masiva de datos y dashboards para apoyar la toma de decisiones.</li>
+                            <li>Desarrollé aplicaciones web internas optimizadas para rendimiento y acceso concurrente.</li>
                         </ul>
                         <div class="timeline-stack">
                             <span class="skill-tag">PHP 5.3</span>
@@ -1185,19 +1283,37 @@
                         <div class="timeline-header">
                             <div>
                                 <h3 class="timeline-title">Programador</h3>
-                                <p class="timeline-company">IPOSTEL — Caracas, Venezuela</p>
+                                <p class="timeline-company">IPOSTEL — Instituto Postal Telegráfico de Venezuela</p>
                             </div>
-                            <span class="timeline-period">2012 - 2013</span>
+                            <span class="timeline-period">Feb 2012 – Ene 2013</span>
                         </div>
                         <ul class="timeline-description">
-                            <li>Desarrollo del sistema nacional de encaminamiento postal</li>
-                            <li>Sistema Envío Expreso Bolivariano con mapeo de rutas regionales</li>
+                            <li>Contribuí al sistema nacional de encaminamiento postal, optimizando rutas de entrega en varias regiones.</li>
+                            <li>Desarrollé el sistema Envío Expreso Bolivariano con mapeo y seguimiento de rutas regionales.</li>
                         </ul>
                         <div class="timeline-stack">
                             <span class="skill-tag">PHP 5.3</span>
                             <span class="skill-tag">MySQL 5.6</span>
                             <span class="skill-tag">GIS</span>
                         </div>
+                    </div>
+                </div>
+
+                <!-- MPPCTII -->
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <div>
+                                <h3 class="timeline-title">Prácticas Profesionales</h3>
+                                <p class="timeline-company">MPPCTII — Ministerio de Ciencia, Tecnología e Industrias Intermedias</p>
+                            </div>
+                            <span class="timeline-period">Jul 2011 – Dic 2012</span>
+                        </div>
+                        <ul class="timeline-description">
+                            <li>Práctica académica enfocada en programación y desarrollo de sistemas empresariales.</li>
+                            <li>Experiencia inicial en ingeniería de software y ciclo de vida de desarrollo.</li>
+                        </ul>
                     </div>
                 </div>
             </div>
@@ -1236,7 +1352,7 @@
                             <p class="certification-org">IBM</p>
                         </div>
                     </div>
-                    <p class="certification-year">2007-2009 (5 certificaciones)<br>Fundamentos de TI, Programación, Aplicaciones, Java</p>
+                    <p class="certification-year">2007–2009 (5 certificaciones)<br>TI y redes, programación, desarrollo de aplicaciones, e-business y Java Business</p>
                 </div>
 
                 <!-- Google -->
@@ -1250,7 +1366,7 @@
                             <p class="certification-org">Google</p>
                         </div>
                     </div>
-                    <p class="certification-year">2008 (4 certificaciones)<br>Desarrollo Web, Cloud Computing, Analítica Web</p>
+                    <p class="certification-year">2008 (4 certificaciones)<br>Desarrollo web I y II, cloud computing, analítica web y e-business</p>
                 </div>
 
                 <!-- Git -->
@@ -1306,7 +1422,7 @@
                         <i class="fas fa-calendar-check"></i>
                     </div>
                     <p class="contact-label">Disponibilidad</p>
-                    <p class="contact-value">Inmediata (Marzo 2026)</p>
+                    <p class="contact-value">Inmediata</p>
                 </div>
             </div>
 
